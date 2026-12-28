@@ -24,7 +24,7 @@ dsh plugin --profile desktop add dsh-sidebar-menu-order
 https://raw.githubusercontent.com/TMAX-2026/dsh-sidebar-menu-order/main/market/index.json
 ```
 
-要求 DSH `>=0.2.2-rc.5 <0.3.0`（`package.json` 的 `engines.dsh`）。
+要求 DSH `>=0.2.2-rc.5 <0.5.0`（`package.json` 的 `engines.dsh`）。
 
 ## 使用
 
